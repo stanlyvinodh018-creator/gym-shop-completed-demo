@@ -1,0 +1,61 @@
+Photos needed (front required, back optional):
+Core Support Bra: images/sports-bras/sb-01-front.jpg  |  images/sports-bras/sb-01-back.jpg
+Flex Medium Impact Bra: images/sports-bras/sb-02-front.jpg  |  images/sports-bras/sb-02-back.jpg
+Seamless Rib Bra: images/sports-bras/sb-03-front.jpg  |  images/sports-bras/sb-03-back.jpg
+Strappy Back Bra: images/sports-bras/sb-04-front.jpg  |  images/sports-bras/sb-04-back.jpg
+High Impact Run Bra: images/sports-bras/sb-05-front.jpg  |  images/sports-bras/sb-05-back.jpg
+Longline Crop Bra: images/sports-bras/sb-06-front.jpg  |  images/sports-bras/sb-06-back.jpg
+Zip-Front Bra: images/sports-bras/sb-07-front.jpg  |  images/sports-bras/sb-07-back.jpg
+Cloud Soft Bra: images/sports-bras/sb-08-front.jpg  |  images/sports-bras/sb-08-back.jpg
+Racerback Pro Bra: images/sports-bras/sb-09-front.jpg  |  images/sports-bras/sb-09-back.jpg
+Twist Front Bra: images/sports-bras/sb-10-front.jpg  |  images/sports-bras/sb-10-back.jpg
+High-Waist Sculpt Leggings: images/leggings/lg-01-front.jpg  |  images/leggings/lg-01-back.jpg
+Seamless Contour Leggings: images/leggings/lg-02-front.jpg  |  images/leggings/lg-02-back.jpg
+Scrunch Booty Leggings: images/leggings/lg-03-front.jpg  |  images/leggings/lg-03-back.jpg
+Pocket Performance Leggings: images/leggings/lg-04-front.jpg  |  images/leggings/lg-04-back.jpg
+Flare Studio Leggings: images/leggings/lg-05-front.jpg  |  images/leggings/lg-05-back.jpg
+Ribbed Comfort Leggings: images/leggings/lg-06-front.jpg  |  images/leggings/lg-06-back.jpg
+Squat-Proof Essential Leggings: images/leggings/lg-07-front.jpg  |  images/leggings/lg-07-back.jpg
+7/8 Run Leggings: images/leggings/lg-08-front.jpg  |  images/leggings/lg-08-back.jpg
+Cross-Waist Leggings: images/leggings/lg-09-front.jpg  |  images/leggings/lg-09-back.jpg
+Thermal Winter Leggings: images/leggings/lg-10-front.jpg  |  images/leggings/lg-10-back.jpg
+Biker Shorts: images/shorts/sh-01-front.jpg  |  images/shorts/sh-01-back.jpg
+Seamless Training Shorts: images/shorts/sh-02-front.jpg  |  images/shorts/sh-02-back.jpg
+2-in-1 Run Shorts: images/shorts/sh-03-front.jpg  |  images/shorts/sh-03-back.jpg
+Flow Training Shorts: images/shorts/sh-04-front.jpg  |  images/shorts/sh-04-back.jpg
+High-Waist Scrunch Shorts: images/shorts/sh-05-front.jpg  |  images/shorts/sh-05-back.jpg
+Ribbed Lounge Shorts: images/shorts/sh-06-front.jpg  |  images/shorts/sh-06-back.jpg
+Pocket Lite Shorts: images/shorts/sh-07-front.jpg  |  images/shorts/sh-07-back.jpg
+Pleated Court Shorts: images/shorts/sh-08-front.jpg  |  images/shorts/sh-08-back.jpg
+Cropped Performance Tee: images/tops/tp-01-front.jpg  |  images/tops/tp-01-back.jpg
+Oversized Training Tee: images/tops/tp-02-front.jpg  |  images/tops/tp-02-back.jpg
+Mesh Back Tank: images/tops/tp-03-front.jpg  |  images/tops/tp-03-back.jpg
+Ribbed Tank: images/tops/tp-04-front.jpg  |  images/tops/tp-04-back.jpg
+Long Sleeve Seamless Top: images/tops/tp-05-front.jpg  |  images/tops/tp-05-back.jpg
+Racerback Tank: images/tops/tp-06-front.jpg  |  images/tops/tp-06-back.jpg
+Boxy Crop Tee: images/tops/tp-07-front.jpg  |  images/tops/tp-07-back.jpg
+Quarter-Zip Long Sleeve: images/tops/tp-08-front.jpg  |  images/tops/tp-08-back.jpg
+Zip-Up Training Hoodie: images/jackets/jk-01-front.jpg  |  images/jackets/jk-01-back.jpg
+Pullover Gym Hoodie: images/jackets/jk-02-front.jpg  |  images/jackets/jk-02-back.jpg
+Cropped Fleece Hoodie: images/jackets/jk-03-front.jpg  |  images/jackets/jk-03-back.jpg
+Lightweight Run Jacket: images/jackets/jk-04-front.jpg  |  images/jackets/jk-04-back.jpg
+Track Jacket: images/jackets/jk-05-front.jpg  |  images/jackets/jk-05-back.jpg
+Quilted Gym Jacket: images/jackets/jk-06-front.jpg  |  images/jackets/jk-06-back.jpg
+Windbreaker Shell: images/jackets/jk-07-front.jpg  |  images/jackets/jk-07-back.jpg
+Fleece Half-Zip: images/jackets/jk-08-front.jpg  |  images/jackets/jk-08-back.jpg
+Tapered Gym Joggers: images/joggers/jg-01-front.jpg  |  images/joggers/jg-01-back.jpg
+Cuffed Fleece Joggers: images/joggers/jg-02-front.jpg  |  images/joggers/jg-02-back.jpg
+Straight-Leg Track Pants: images/joggers/jg-03-front.jpg  |  images/joggers/jg-03-back.jpg
+Cargo Pocket Joggers: images/joggers/jg-04-front.jpg  |  images/joggers/jg-04-back.jpg
+Lightweight Woven Joggers: images/joggers/jg-05-front.jpg  |  images/joggers/jg-05-back.jpg
+Wide-Leg Sweatpants: images/joggers/jg-06-front.jpg  |  images/joggers/jg-06-back.jpg
+Seamless Gym Bodysuit: images/bodysuits/bs-01-front.jpg  |  images/bodysuits/bs-01-back.jpg
+Long Sleeve Bodysuit: images/bodysuits/bs-02-front.jpg  |  images/bodysuits/bs-02-back.jpg
+Square Neck Bodysuit: images/bodysuits/bs-03-front.jpg  |  images/bodysuits/bs-03-back.jpg
+Ribbed Zip Bodysuit: images/bodysuits/bs-04-front.jpg  |  images/bodysuits/bs-04-back.jpg
+Backless Studio Bodysuit: images/bodysuits/bs-05-front.jpg  |  images/bodysuits/bs-05-back.jpg
+Seamless Bra & Legging Set: images/coord-sets/cs-01-front.jpg  |  images/coord-sets/cs-01-back.jpg
+Ribbed Bra & Short Set: images/coord-sets/cs-02-front.jpg  |  images/coord-sets/cs-02-back.jpg
+Hoodie & Jogger Set: images/coord-sets/cs-03-front.jpg  |  images/coord-sets/cs-03-back.jpg
+Tank & Short Set: images/coord-sets/cs-04-front.jpg  |  images/coord-sets/cs-04-back.jpg
+Zip Jacket & Legging Set: images/coord-sets/cs-05-front.jpg  |  images/coord-sets/cs-05-back.jpg
